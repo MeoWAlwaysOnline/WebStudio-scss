@@ -1,0 +1,79 @@
+nav {
+    justify-content: space-between;
+}
+
+
+
+.header-info-links, .header-info-list {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 50px;
+    font-weight: 500;
+    user-select: none;
+    flex-wrap: wrap;
+}
+
+.name-add {
+    color: rgba(33, 150, 243, 1);
+    font-family: "Raleway"
+}
+
+.name {
+    font-family: "Raleway"
+}
+
+.header-info-item {
+    color: rgba(117, 117, 117, 1);
+    fill: rgba(117, 117, 117, 1);
+}
+
+.header-info-items {
+    position: relative;
+}
+
+.header-info-items:hover {
+    color: rgba(33, 150, 243, 1);
+    cursor: pointer;
+    fill: #2196F3;
+}
+
+.header-info-items::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -31px;
+  background-color:rgba(33, 150, 243, 1);
+  width: 100%;
+  height: 3px;
+  border-radius: 5px;
+  transition-property: transform;
+  transform: scaleX(0);
+  transition-duration: 500ms;
+  transition-timing-function: ease-in-out;
+  transition-delay: 100ms;
+  transform-origin: bottom right;
+}
+
+.header-info-items:hover::after {
+  transform: scaleX(1);
+    transform-origin: bottom left;
+}
+
+.svg-style-header {
+    width: 16px;
+    height: 12px;
+    align-items: center;
+}
+
+.header-info-item > svg {
+    width: 20px;
+    height: 15px;
+}
+
+.header-info {
+    display: flex;
+    height: 80px;
+    align-items: center;
+    flex-wrap: wrap;
+}

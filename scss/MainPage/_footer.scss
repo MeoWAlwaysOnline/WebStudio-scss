@@ -1,0 +1,36 @@
+.footer-info {
+    background-color: rgba(47, 48, 58, 1);
+    height: 252px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.footer-info > .container {
+    display: flex;
+}
+
+.footer-info-list :first-child {
+   font-weight: 400;
+   line-height: 24px;
+   letter-spacing: 3%;
+   color: rgb(255, 255, 255);
+}
+
+.footer-info-items {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 3%;
+    color: rgba(255, 255, 255, 0.6) ;
+}
+
+.footer-info-list {
+   font-weight: 400;
+   line-height: 24px;
+   letter-spacing: 3%;
+   color: rgba(255, 255, 255, 1);
+   list-style: none;
+   display: flex;
+   flex-direction: column;
+}
